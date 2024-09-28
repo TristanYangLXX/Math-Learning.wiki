@@ -15,3 +15,9 @@ Foundation for Further Exploration: Proofs add rigorously tested truths to the b
 Enhancement of Problem-Solving Skills: The process of proving improves critical thinking and logical reasoning, essential skills in mathematics and analytical fields.
 
 Contribution to Mathematical Rigor: Proofs maintain the rigor and precision of mathematical discourse, ensuring clarity and accuracy in the field.
+
+
+
+Creative ways to solve math problem: 
+
+The creative process in mathematics is a blend of acquired knowledge, refined problem-solving skills, extensive practice, intuitive thinking, and personal traits, all influenced by historical and cultural contexts. This multifaceted nature means that while a high IQ can be beneficial, it is the combination of many factors that enables mathematicians to invent novel solutions and prove complex theorem
