@@ -21,3 +21,7 @@ Contribution to Mathematical Rigor: Proofs maintain the rigor and precision of m
 Creative ways to solve math problem: 
 
 The creative process in mathematics is a blend of acquired knowledge, refined problem-solving skills, extensive practice, intuitive thinking, and personal traits, all influenced by historical and cultural contexts. This multifaceted nature means that while a high IQ can be beneficial, it is the combination of many factors that enables mathematicians to invent novel solutions and prove complex theorem
+
+Calculus Expression
+
+<img width="672" alt="Screenshot 2024-09-28 at 12 27 13 PM" src="https://github.com/user-attachments/assets/449406b3-3ecf-4767-b71d-ccd8c029c12c">
